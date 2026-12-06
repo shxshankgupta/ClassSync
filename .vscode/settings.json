@@ -1,0 +1,4 @@
+{
+  "typescript.tsdk": "ws-relay/node_modules/typescript/lib",
+  "js/ts.tsdk.path": "ws-relay/node_modules/typescript/lib"
+}

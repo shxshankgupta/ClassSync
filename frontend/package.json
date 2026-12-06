@@ -1,0 +1,42 @@
+{
+  "name": "frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.758.0",
+    "@aws-sdk/s3-request-presigner": "^3.758.0",
+    "@google/generative-ai": "^0.24.0",
+    "@livekit/components-react": "^2.6.8",
+    "@supabase/ssr": "^0.12.4",
+    "@supabase/supabase-js": "^2.112.3",
+    "fabric": "^6.6.1",
+    "jose": "^5.10.0",
+    "lib0": "^0.2.117",
+    "livekit-client": "^2.7.5",
+    "livekit-server-sdk": "^2.9.5",
+    "lucide-react": "^1.31.0",
+    "next": "16.3.1",
+    "pdfjs-dist": "^4.10.38",
+    "perfect-freehand": "^1.2.3",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "y-protocols": "^1.0.7",
+    "yjs": "^13.6.32"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.1",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

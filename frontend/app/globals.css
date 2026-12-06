@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@500;600&family=Work+Sans:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: #1E3A2F;
+  --foreground: #F7F3E8;
+}
+
+body.dark {
+  background-color: #1E3A2F;
+  color: #F7F3E8;
+  font-family: 'Work Sans', sans-serif;
+}
+
+/* Light Theme: Notebook Grid */
+body.light {
+  background-color: #FAF9F6;
+  background-image: radial-gradient(#2B3A67 0.75px, transparent 0.75px), linear-gradient(#E3E0D8 1px, transparent 1px), linear-gradient(90deg, #E3E0D8 1px, transparent 1px);
+  background-size: 28px 28px;
+  color: #2B3A67;
+  font-family: 'Work Sans', sans-serif;
+}
+
+.font-serif {
+  font-family: 'Fraunces', serif;
+}
+
+.font-mono {
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.font-sans {
+  font-family: 'Work Sans', sans-serif;
+}
+
+.chalk-underline {
+  text-decoration: underline;
+  text-decoration-color: #E8B84B;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 3px;
+}
+
+/* ── Light Mode Notebook Grid Overrides ────────────────────────────────────── */
+
+html.light header,
+body.light header {
+  background-color: #FFFFFF !important;
+  border-color: rgba(43, 58, 103, 0.12) !important;
+  color: #2B3A67 !important;
+}
+
+body.light h1,
+body.light h2,
+body.light h3,
+body.light p,
+body.light span,
+body.light label {
+  color: #2B3A67;
+}
+
+body.light .bg-\[\#1E3A2F\] {
+  background-color: #FAF9F6 !important;
+  color: #2B3A67 !important;
+}
+
+body.light .bg-\[\#2A4A3B\] {
+  background-color: #FFFFFF !important;
+  border-color: rgba(43, 58, 103, 0.15) !important;
+  color: #2B3A67 !important;
+  box-shadow: 3px 3px 0px rgba(43, 58, 103, 0.12) !important;
+}
+
+body.light .bg-\[\#1E3A2F\]\/60,
+body.light .bg-\[\#1E3A2F\]\/40 {
+  background-color: #F4F2EC !important;
+}
+
+body.light .border-white\/10 {
+  border-color: rgba(43, 58, 103, 0.15) !important;
+}
+
+body.light .text-\[\#F7F3E8\] {
+  color: #2B3A67 !important;
+}
+
+body.light .text-\[\#F7F3E8\]\/70,
+body.light .text-\[\#F7F3E8\]\/60,
+body.light .text-\[\#F7F3E8\]\/50,
+body.light .text-\[\#F7F3E8\]\/40 {
+  color: rgba(43, 58, 103, 0.65) !important;
+}
+
+body.light .text-\[\#E8B84B\] {
+  color: #2B3A67 !important;
+}
+
+body.light input,
+body.light select {
+  background-color: #FAF9F6 !important;
+  color: #2B3A67 !important;
+  border-color: rgba(43, 58, 103, 0.2) !important;
+}
+
+body.light input::placeholder {
+  color: rgba(43, 58, 103, 0.4) !important;
+}
+
+body.light .bg-\[\#E8B84B\] {
+  background-color: #2B3A67 !important;
+  color: #FFFFFF !important;
+}
+
+body.light .bg-\[\#E8B84B\] span,
+body.light .bg-\[\#E86A4F\] span {
+  color: #FFFFFF !important;
+}
+
+body.light button.bg-\[\#E8B84B\]:hover {
+  background-color: #3b4d82 !important;
+}
