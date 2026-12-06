@@ -139,3 +139,10 @@ npm run dev
 4. **Media Storage**: **Cloudflare R2** (10GB free storage, 0 egress fees).
 5. **WebRTC SFU**: **LiveKit Cloud Free Tier** (50GB bandwidth/month).
 6. **AI Engine**: **Google Gemini API Free Tier** (15 RPM free).
+
+## 👤 Author
+
+**Shashank**
+- LinkedIn: [https://linkedin.com/in/shxshankgupta]
+- GitHub: [@shashank](https://github.com/shxshankgupta)
+
